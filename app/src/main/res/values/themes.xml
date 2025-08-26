@@ -1,0 +1,11 @@
+<resources xmlns:tools="http://schemas.android.com/tools">
+    <!-- Base application theme. -->
+    <style name="Base.Theme.EmiManager" parent="Theme.Material3.DayNight.NoActionBar">
+        <!-- Primary theme colors -->
+        <item name="colorPrimary">#0071A4</item>
+        <item name="colorPrimaryDark">#0071A4</item> <!-- For older devices -->
+        <item name="android:statusBarColor">#0071A4</item> <!-- Status bar color -->
+    </style>
+
+    <style name="Theme.EmiManager" parent="Base.Theme.EmiManager" />
+</resources>

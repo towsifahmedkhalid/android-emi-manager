@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "750909408705",
+    "project_id": "emimanager-50860",
+    "storage_bucket": "emimanager-50860.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:750909408705:android:048137ec4cef2f65979b40",
+        "android_client_info": {
+          "package_name": "com.example.emimanager"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAQi7OZSCIX1qMkkvouUoTsZ8WrXgH_zbY"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
